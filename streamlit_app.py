@@ -27,7 +27,7 @@ MAX_MESSAGES = 20  # the most messages one visitor can send in a chat
 load_dotenv()
 client = openai.OpenAI(
     base_url="https://openrouter.ai/api/v1",
-    api_key=os.environ["OPENROUTER_API_KEY"],
+    api_key=os.getenv("OPENROUTER_API_KEY") or st.secrets["OPENROUTER_API_KEY"],
 )
 
 st.title(TITLE)
