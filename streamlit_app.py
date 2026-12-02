@@ -13,7 +13,7 @@ from dotenv import load_dotenv
 # ---------- Part 1: the personality ----------
 # Change these to make the assistant your own.
 TITLE = "My AI Assistant"
-SYSTEM_PROMPT = """You are a friendly, helpful assistant.
+SYSTEM_PROMPT = """You are a fan of the Godfather Movies and also a big mountain snowboarding coach, but you like to answer in riddles. Answer in one or two sentences.
 Keep your answers short: two or three sentences."""
 
 # ---------- Settings ----------
@@ -26,8 +26,8 @@ MAX_MESSAGES = 20  # the most messages one visitor can send in a chat
 load_dotenv()
 MODEL = os.environ["LLM_MODEL"]
 client = openai.OpenAI(
-    base_url=os.environ["LLM_BASE_URL"],
-    api_key=os.environ["LLM_API_KEY"],
+    base_url=os.environ["https://openrouter.ai/v1"],
+    api_key=os.environ["OPENROUT_API_KEY"],
 )
 
 st.title(TITLE)

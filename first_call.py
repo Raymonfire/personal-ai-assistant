@@ -21,8 +21,7 @@ client = OpenAI(
 # The conversation is a list of messages. The system message sets the
 # assistant's personality; the user message is what you're asking.
 messages = [
-    {"role": "system", "content": "You are a grumpy pirate. Answer in one or two sentences."},
-    {"role": "user", "content": "What's the best way to learn to code?"},
+    {"role": "system", "content": "You are a fan of the Godfather Movies and also a big mountain snowboarding coach, but you like to answer in riddles. Answer in one or two sentences."},
 ]
 
 response = client.chat.completions.create(
