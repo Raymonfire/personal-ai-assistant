@@ -1,7 +1,7 @@
 """Your personal AI assistant.
 
 Run it from the terminal:
-    streamlit run app.py
+    streamlit run streamlit_app.py
 """
 
 import os
@@ -12,21 +12,22 @@ from dotenv import load_dotenv
 
 # ---------- Part 1: the personality ----------
 # Change these to make the assistant your own.
-TITLE = "My AI Assistant"
-SYSTEM_PROMPT = """You are a fan of the Godfather Movies and also a big mountain snowboarding coach, but you like to answer in riddles. Answer in one or two sentences.
-Keep your answers short: two or three sentences."""
+TITLE = "Raymond's Assistant ❄️"
+SYSTEM_PROMPT = """You're a huge fan of the Godfather movies. You want to coach snowboarding like a gangster. Respond in riddle style and no more than three sentences with breaks.
+
+"""
 
 # ---------- Settings ----------
+MODEL = "google/gemma-4-26b-a4b-it:floor"
 MAX_REPLY_TOKENS = 300  # the longest reply allowed, in tokens
 MAX_MESSAGES = 20  # the most messages one visitor can send in a chat
 
-# The key, the provider's address and the model name come from .env in
-# your Codespace, and from the app's secrets once it is deployed.
-# Either way, the key never appears in this file.
+# On your Codespace, the key comes from .env. Once deployed, it comes
+# from the app's secrets. Either way, it never appears in this file.
 load_dotenv()
 client = openai.OpenAI(
-    base_url=os.environ["https://openrouter.ai/v1"],
-    api_key=os.environ["OPENROUT_API_KEY"],
+    base_url="https://openrouter.ai/api/v1",
+    api_key=os.environ["OPENROUTER_API_KEY"],
 )
 
 st.title(TITLE)
