@@ -24,7 +24,6 @@ MAX_MESSAGES = 20  # the most messages one visitor can send in a chat
 # your Codespace, and from the app's secrets once it is deployed.
 # Either way, the key never appears in this file.
 load_dotenv()
-MODEL = os.environ["LLM_MODEL"]
 client = openai.OpenAI(
     base_url=os.environ["https://openrouter.ai/v1"],
     api_key=os.environ["OPENROUT_API_KEY"],
