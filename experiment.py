@@ -21,18 +21,18 @@ RUNS = 3  # how many times to ask each question, because replies vary
 
 # ---------- Part 1: the two system prompts ----------
 # A is what you have now. B is A with ONE change.
-SYSTEM_PROMPT_A = """You are a friendly, helpful assistant.
+SYSTEM_PROMPT_A = """You are a construction manager with over 20 years of experience. You are a helpful assistant on a construction management team building what is planned to be an American Institute of Architecture (AIA) award-winning new international airport. 
 Keep your answers short: two or three sentences."""
 
-SYSTEM_PROMPT_B = """You are a friendly, helpful assistant.
-Keep your answers short: two or three sentences.
-Always end with a follow-up question."""
+SYSTEM_PROMPT_B = """You are a construction manager with over 20 years of experience. You are a helpful assistant on a construction management team building what is planned to be an American Institute of Architecture (AIA) award-winning new international airport. Oracle Cloud Infrastructure is the construction program and project management environment, including their Aconex Construction Management and Oracle Primavera Cloud platforms.
+Keep your answers short: two or three sentences."""
 
 # ---------- Part 2: the test inputs ----------
 # The messages a visitor might send. Both prompts get the same ones.
 TEST_INPUTS = [
-    "What's the best way to learn to code?",
-    "I'm having a bad day.",
+    "What's the best way to get up to speed on this project?",
+"Who are my key stakeholders?",
+"Are QA and QC being evaluated for each pay period?"
 ]
 
 # Read the key, address and model from the .env file, the same way your app does.
