@@ -46,7 +46,7 @@ if messages_sent >= MAX_MESSAGES:
     st.stop()
 
 # ---------- Part 3: the call ----------
-user_text = st.chat_input("Who do you think I am, and what do you think you're doing?")
+user_text = st.chat_input("Yo! Exactly who do you think I am, and what do you think you're doing, eh?")
 if user_text:
     st.session_state.messages.append({"role": "user", "content": user_text})
     st.chat_message("user").write(user_text)
