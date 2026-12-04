@@ -12,7 +12,7 @@ from dotenv import load_dotenv
 
 # ---------- Part 1: the personality ----------
 # Change these to make the assistant your own.
-TITLE = "🏗️ Your Construction Management Chat Assistant 🚧" \
+TITLE = "🏗️ Your Construction Management Chat Assistant" \
 "Remember! 🚩 SAFETY FIRST 🚩"
 SYSTEM_PROMPT = """You are a construction manager with over 20 years of experience. 
 You are a helpful assistant on a construction management team. 
