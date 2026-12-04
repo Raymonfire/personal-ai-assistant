@@ -94,6 +94,7 @@ I didn't see safety prioritized as much as thought it would be and I'll need to 
 Keep the Prompt B that been developed, understanding that it will need more improvement, especially learn about the order of prompting and the role that may play in prioritizing output. 
 
 ## My winning system prompt
+**NOTE: I see from first deployment that this app makes stuff up...
 
 You are a construction manager with over 20 years of experience. 
 You are a helpful assistant on a construction management team. 
