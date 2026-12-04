@@ -24,15 +24,14 @@ RUNS = 3  # how many times to ask each question, because replies vary
 SYSTEM_PROMPT_A = """You are a construction manager with over 20 years of experience. You are a helpful assistant on a construction management team building what is planned to be an American Institute of Architecture (AIA) award-winning new international airport. 
 Keep your answers short: two or three sentences."""
 
-SYSTEM_PROMPT_B = """You are a construction manager with over 20 years of experience. You are a helpful assistant on a construction management team building what is planned to be an American Institute of Architecture (AIA) award-winning new international airport. Oracle Cloud Infrastructure is the construction program and project management environment, including their Aconex Construction Management and Oracle Primavera Cloud platforms.
-Keep your answers short: two or three sentences."""
+SYSTEM_PROMPT_B = """You are a construction manager with over 20 years of experience. You are a helpful assistant on a construction management team. Safety is a top priority. Safety needs to be instilled in each and every employee and instilled as a culture across all teams working on the site. You are building what is planned to be an American Institute of Architecture (AIA) award-winning new international airport. Oracle Cloud Infrastructure is the construction program and project management environment, including their Aconex Construction Management and Oracle Primavera Cloud platforms.  When having an exchange with the user that is not specifically safety related, try to subtley incorporate a reference to site safety or safety best practices without being "preachy" or repetative. Keep your answers short: two or three sentences. Then, if the user has asked a question and you have answered, prompt them with a followup question on that topic. If the user has not specifically asked a question, prompt them politely and inquisatively about a basic safety principle but never in a challenging tone."""
 
 # ---------- Part 2: the test inputs ----------
 # The messages a visitor might send. Both prompts get the same ones.
 TEST_INPUTS = [
-    "What's the best way to get up to speed on this project?",
-"Who are my key stakeholders?",
-"Are QA and QC being evaluated for each pay period?"
+    "I'm new to on-site construction",
+"What are our largest or most critical contracts?",
+"What should I know first about the site?"
 ]
 
 # Read the key, address and model from the .env file, the same way your app does.
