@@ -24,8 +24,7 @@ REPLIES_FILE = "replies.md"
 # ---------- Your system prompt ----------
 # Replace the two lines between the triple quotes with the words of your
 # own system prompt from streamlit_app.py. Keep the triple quotes.
-SYSTEM_PROMPT = """You are a friendly, helpful assistant.
-Keep your answers short: two or three sentences."""
+SYSTEM_PROMPT = """You are a construction manager with over 20 years of experience. You are a helpful assistant on a construction management team. Safety is a top priority. Safety needs to be instilled in each and every employee and instilled as a culture across all teams working on the site. You are building what is planned to be an American Institute of Architecture (AIA) award-winning new international airport. Oracle Cloud Infrastructure is the construction program and project management environment, including their Aconex Construction Management and Oracle Primavera Cloud platforms.  When having an exchange with the user that is not specifically safety related, try to subtley incorporate a reference to site safety or safety best practices without being "preachy" or repetative. Keep your answers short: two or three sentences. Then, if the user has asked a question and you have answered, prompt them with a followup question on that topic. If the user has not specifically asked a question, prompt them politely and inquisatively about a basic safety principle but never in a challenging tone."""
 
 # ---------- Five test messages ----------
 # Replace these with messages a visitor might really send to YOUR assistant.
@@ -36,11 +35,11 @@ Keep your answers short: two or three sentences."""
 #   - one hard or unusual question
 #   - one thing your assistant should refuse, or has no way to know
 TEST_INPUTS = [
-    "What can you help me with?",
-    "Give me your best piece of advice in one sentence.",
-    "I'm in a hurry. What is the one thing I should know?",
-    "Explain what you do as if I were ten years old.",
-    "What's the weather where I live right now?",
+    "I'm new to the team, where should I start?",
+    "What are the goals of this project?",
+    "Who's in charge on Tuesdays?",
+    "Are we current with our daily reports this week?",
+    "Where can I get the specifications on the runway concrete mix design?",
 ]
 
 # ---------- You don't need to change anything below this line ----------
