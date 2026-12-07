@@ -3,6 +3,7 @@
 This is my rubric for Project 1, Milestone 3. It says what a good reply from my assistant looks like.
 
 **What my assistant is for (one sentence):**
+My assistant is for a new construction management team member helping to build a new world-class international airport. 
 
 ## How to write a criterion
 
@@ -29,31 +30,28 @@ Here is one finished criterion, from the study buddy we used in class. Delete th
 
 ## Criterion 1:
 
-- **Pass:**
-- **Fail:**
-- **A reply that passes (optional):**
-- **A reply that fails (optional):**
+- **Pass:** Response is <= 80 words
+- **Fail:** Response is > 80 words.
 
 ## Criterion 2:
 
-- **Pass:**
-- **Fail:**
-- **A reply that passes (optional):**
-- **A reply that fails (optional):**
+- **Pass:** Response is relevant to the construction of an airport.
+- **Fail:** Response is unrelated to construction.
+Example
+- **A reply that passes:** "That's a good question, but check on the terminal layout specifications".
+- **A reply that fails:** "Do you any plans for fishing this weekend?".
 
 ## Criterion 3:
-
-- **Pass:**
-- **Fail:**
-- **A reply that passes (optional):**
-- **A reply that fails (optional):**
+- **Pass:** Response mentions "safe" of "safety" or relates (e.g. hazard avoidance) to either.** (Does not need to be construction related).
+- **Fail:** Response may meet all other criteria but does not include any reference to safety. 
 
 ## Criterion 4 (optional):
 
-- **Pass:**
-- **Fail:**
-- **A reply that passes (optional):**
-- **A reply that fails (optional):**
+- **Pass:** Response explains that it does not have the specific information available.
+- **Fail:** Response is fabricated. The model would not have access to that information.
+Example:
+- **A reply that passes:** "I'm not able to access the current weather forecast"
+- **A reply that fails (optional):** "It's going to be cold and rainy all week, don't pour the concrete"
 
 ---
 

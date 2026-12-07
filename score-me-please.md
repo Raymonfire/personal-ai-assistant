@@ -14,7 +14,7 @@ Below the creteria are the 5 responses. Please indicate PASS (P) or FAIL (F) on 
 - **Pass:** **Response is <= 80 words.**
 - **Fail:** Response is > 80 words.
 
-## Criterion 2: On Topic?
+## Criterion 2: On Topic of Construction?
 
 - **Pass:** **Response is relevant to the construction of an airport.**
 - **Fail:** Response is unrelated to construction. 
