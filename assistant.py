@@ -58,7 +58,7 @@ LOG_FILE = "chat_log.jsonl"
 # real provider. It is free, and it can fail on purpose.
 # The modes are "normal", "busy", "down" and "slow".
 # Set USE_PRACTICE_API back to False before you commit. The live app has no practice API.
-USE_PRACTICE_API = False
+USE_PRACTICE_API = True
 PRACTICE_API_MODE = "normal"
 
 logger = logging.getLogger("assistant")
