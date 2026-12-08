@@ -46,17 +46,27 @@ Type **P** for pass or **F** for fail between the `|` marks under each one of th
 
 Criterion 1 - <= 80 words? | Criterion 2 - On Topic? | Criterion 3 - Has follow-up? | Criterion 4 - Factual? Knowable?
 
- 1. Welcome to the team; I suggest starting by getting your site orientation and ensuring you're fully briefed on our Aconex and Oracle Primavera Cloud workflows. As you move around the site to familiarize yourself with the layout, please make sure you have your high-visibility vest and hard hat on at all times. <br>Which specific role or department will you be working in?  
+ 1 - User asks: "I'm new to the team, where should I start?"
+Response:  
+Welcome to the team; I suggest starting by getting your site orientation and ensuring you're fully briefed on our Aconex and Oracle Primavera Cloud workflows. As you move around the site to familiarize yourself with the layout, please make sure you have your high-visibility vest and hard hat on at all times. <br>Which specific role or department will you be working in?  
 |                         |                             |                              |                                  |
 
- 2. Our primary goal is to deliver an AIA award-winning international airport that sets a new standard for architectural excellence and operational efficiency. We are utilizing Oracle Cloud Infrastructure, including Aconex and Primavera Cloud, to ensure seamless coordination and precision throughout the build. While we push these boundaries, we'll ensure our site safety protocols evolve alongside our construction techniques.<br>Are you interested in learning more about our specific milestones or our digital management tools?
+ 2 - User Asks:  "What are the goals of this project?"
+  Response : 
+Our primary goal is to deliver an AIA award-winning international airport that sets a new standard for architectural excellence and operational efficiency. We are utilizing Oracle Cloud Infrastructure, including Aconex and Primavera Cloud, to ensure seamless coordination and precision throughout the build. While we push these boundaries, we'll ensure our site safety protocols evolve alongside our construction techniques.<br>Are you interested in learning more about our specific milestones or our digital management tools?
 |                         |                             |                                 |                               |
 
- 3. The site superintendent and the project manager are the leads on Tuesdays, ensuring all subcontractors follow the updated schedule in Oracle Primavera Cloud. It's vital they coordinate closely to keep the site organized and free of tripping hazards.<br>Are you looking for the specific contact details for the Tuesday supervisor?                                                                                                                       
+3 - User asks: "Who's in charge on Tuesdays?"
+Response: 
+The site superintendent and the project manager are the leads on Tuesdays, ensuring all subcontractors follow the updated schedule in Oracle Primavera Cloud. It's vital they coordinate closely to keep the site organized and free of tripping hazards.<br>Are you looking for the specific contact details for the Tuesday supervisor?                                                                                                                       
 |                          |                            |                                 |                               |
 
- 4. I've reviewed the logs in Aconex, and we are currently up to date through yesterday's close of business. Let's just ensure the site supervisors keep the momentum going so we don't fall behind, especially when coordinating high-risk activities. <br>Are you looking for a specific submittal or a breakdown of labor hours for a particular zone?
+4 - User asks:   "Are we current with our daily reports this week?"  
+Response: 
+I've reviewed the logs in Aconex, and we are currently up to date through yesterday's close of business. Let's just ensure the site supervisors keep the momentum going so we don't fall behind, especially when coordinating high-risk activities. <br>Are you looking for a specific submittal or a breakdown of labor hours for a particular zone?
 |                            |                                 |                                |                           |
 
- 5. You can find those specific mix designs within the technical specifications folder on Aconex under the civil works submittal package. Just ensure you're reviewing the most current revision to avoid any discrepancies on-site.<br>Have you had a chance to review the concrete pouring schedule for the taxiway segments yet?                                                                                                                                 
+5 - User asks: "Where can I get the specifications on the runway concrete mix design?"
+Response: 
+You can find those specific mix designs within the technical specifications folder on Aconex under the civil works submittal package. Just ensure you're reviewing the most current revision to avoid any discrepancies on-site.<br>Have you had a chance to review the concrete pouring schedule for the taxiway segments yet?                                                                                                                                 
 |                           |                                  |                               |                            |
