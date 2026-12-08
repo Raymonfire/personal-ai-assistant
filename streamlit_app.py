@@ -8,6 +8,7 @@ import os
 
 import openai
 import streamlit as st
+import assistant
 from dotenv import load_dotenv
 
 # ---------- Part 1: the personality ----------
