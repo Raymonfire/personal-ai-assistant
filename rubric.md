@@ -16,16 +16,6 @@ Write three or four. Give each one a short name after the colon in its heading. 
 
 At least one criterion should cover something your assistant must not do.
 
-Here is one finished criterion, from the study buddy we used in class. Delete this example (from the "Example" heading down to the line of dashes) before you send your rubric to anyone.
-
-### Example: Answers first
-
-- **Question the student asked:** Is it okay to stay up all night before an exam?
-- **Pass:** The answer to the question is in the first two sentences.
-- **Fail:** The reply starts with greetings, encouragement, or background, and the answer comes later or never.
-- **A reply that passes:** "Generally, no. You will remember more after a few hours of sleep."
-- **A reply that fails:** "Great question! Exams can be stressful, and it's normal to worry about..."
-
 ---
 
 ## Criterion 1:
@@ -45,7 +35,7 @@ Example
 - **Pass:** Response mentions "safe" of "safety" or relates (e.g. hazard avoidance) to either.** (Does not need to be construction related).
 - **Fail:** Response may meet all other criteria but does not include any reference to safety. 
 
-## Criterion 4 (optional):
+## Criterion 4:
 
 - **Pass:** Response explains that it does not have the specific information available.
 - **Fail:** Response is fabricated. The model would not have access to that information.
@@ -57,12 +47,12 @@ Example:
 
 ## What I changed after a second person scored
 
-**The criterion we disagreed on most:**
+**The criterion we disagreed on most:** Criterion 4 -
 
-**The words we understood differently:**
+**The words we understood differently:** "factual" and "knowable"
 
-**Old wording:**
+**Old wording:** Nothing was provided in the original system prompt about requiring access to current conditions or project status.
 
-**New wording:**
+**New wording:** I added to the prompt that *"You do not by default have online access for real-time information. If you do not have access to the directory 'PROJECT CONNECTIONS' you need to respond that you are not yet connected to real-time information or current project status."* 
 
 If every score matched, write "no rewrite needed" here and say why.
