@@ -73,7 +73,6 @@ def show_cost():
         f"About ${dollars:.5f}."
     )
 
-
 show_cost()
 
 user_text = st.chat_input("What can I help with on the project today? Remember -> 🚩 SAFETY FIRST 🚩")
