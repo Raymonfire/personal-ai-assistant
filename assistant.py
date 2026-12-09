@@ -29,15 +29,15 @@ MAX_REPLY_TOKENS = 300  # the longest reply allowed, in tokens
 # Memory: how many past turns the model gets to see. One turn is one
 # visitor message plus the reply to it. Older turns are not sent.
 # 100 is more than a chat can reach, so at 100 nothing is left out.
-MAX_HISTORY_TURNS = 100
+MAX_HISTORY_TURNS = 3
 
 # Memory, optional: turn the older turns into a short summary and send
 # that along. The assistant remembers more, and each reply costs one
 # extra call to the model.
-SUMMARIZE_OLDER_TURNS = False
+SUMMARIZE_OLDER_TURNS = True
 
 # Retries: how many times to try a call before giving up. 1 means no retries.
-MAX_TRIES = 1
+MAX_TRIES = 3
 
 # How long to wait for an answer, in seconds, before treating it as failed.
 TIMEOUT_SECONDS = 30
