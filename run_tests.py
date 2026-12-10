@@ -25,6 +25,7 @@ CRITERIA = [
     "criterion 1",
     "criterion 2",
     "criterion 3",
+    "criterion 4",
 ]
 
 # ---------- You don't need to change anything below this line ----------
