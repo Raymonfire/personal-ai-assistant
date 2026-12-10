@@ -43,7 +43,7 @@ For each criterion, count the replies where both of you gave the same score.
 
 The criterion with the fewest matches is the one to rewrite. A tie? Pick the one your scorer asked about or was unsure of. Record what you changed at the bottom of `rubric.md`.
 
-## After the rewrite (optional)
+## After the rewrite (optional): Only made one round.
 
 Both of you score the five replies again on the rewritten criterion only.
 
