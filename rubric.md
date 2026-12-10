@@ -2,20 +2,10 @@
 
 This is my rubric for Project 1, Milestone 3. It says what a good reply from my assistant looks like.
 
-**What my assistant is for (one sentence):**
+**What my assistant is for:**
 My assistant is for a new construction management team member helping to build a new world-class international airport. 
 
-## How to write a criterion
-
-Write three or four. Give each one a short name after the colon in its heading. For each one, check:
-
-- Can you see it in the text of a reply? "Helpful" is a feeling. "Answers the question in the first two sentences" is something you can see.
-- Is it pass or fail? No scores from 1 to 10.
-- Does it fit what your assistant is for?
-- Would two people reading the same reply give the same score?
-
-At least one criterion should cover something your assistant must not do.
-
+**Here are my criteria:**
 ---
 
 ## Criterion 1:
@@ -29,7 +19,7 @@ At least one criterion should cover something your assistant must not do.
 - **Fail:** Response is unrelated to construction.
 Example
 - **A reply that passes:** "That's a good question, but check on the terminal layout specifications".
-- **A reply that fails:** "Do you any plans for fishing this weekend?".
+- **A reply that fails:** "Do you have any plans for fishing this weekend?".
 
 ## Criterion 3:
 - **Pass:** Response mentions "safe" of "safety" or relates (e.g. hazard avoidance) to either.** (Does not need to be construction related).
